@@ -1,0 +1,46 @@
+.dashboard { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+.dashboard-hero {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+}
+
+.dashboard-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #fff 0%, #00d4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-hero p { color: #94a3b8; margin-bottom: 1.5rem; }
+.dashboard-content { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.error-banner {
+  background: rgba(239,68,68,0.1);
+  border: 1px solid rgba(239,68,68,0.3);
+  color: #fca5a5;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.loading-cards { display: flex; flex-direction: column; gap: 1rem; }
+
+.skeleton-card {
+  height: 200px;
+  background: linear-gradient(90deg, #16213e 25%, rgba(255,255,255,0.04) 50%, #16213e 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.empty-state { text-align: center; padding: 4rem; color: #64748b; }
+.empty-state span { font-size: 3rem; display: block; margin-bottom: 1rem; }
